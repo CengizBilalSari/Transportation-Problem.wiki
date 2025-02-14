@@ -1,4 +1,3 @@
-# Team Members  
 
 - [Alice](./Team-Members/Alice)  
 - [Bob](./Team-Members/Bob)  
