@@ -2,30 +2,26 @@
 
 📑 [Communication Plan](Communication-Plan)
 
-## 🎓 Group Members
-- [Personal Information Page Template](Personal-Information-Page-Template)
-
+## 🚀 Team Members
 <details>
-  <summary>📌 Group Members</summary>
+  <summary>📌 Team Members</summary>
 
-  - [Alice Johnson](Alice-Johnson)
-  - [Bob Smith](Bob-Smith)
-  - [Charlie Davis](Charlie-Davis)
-  - [Diana Roberts](Diana-Roberts)
-  - [Ethan Brown](Ethan-Brown)
-  - [Fiona White](Fiona-White)
-  - [George Miller](George-Miller)
-  - [Hannah Wilson](Hannah-Wilson)
-  - [Isaac Martinez](Isaac-Martinez)
-  - [Julia Taylor](Julia-Taylor)
-  - [Kevin Anderson](Kevin-Anderson)
-  - [Liam Thomas](Liam-Thomas)
+  - [Uygar Apan](Uygar-Apan)
+  - [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [Serdar Bahar](Serdar-Bahar)
+  - [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
+  - [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
+  - [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
+  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
 </details>
 
 ## ✍️ Meeting Notes
 - [Meeting Notes Template](Meeting-Notes-Template)
-
 <details>
   <summary>📌 Meeting Notes of 451</summary>
 
