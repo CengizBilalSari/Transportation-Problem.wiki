@@ -23,8 +23,8 @@
 ## ✍️ Meeting Notes
 - [Meeting Notes Template](Meeting-Notes-Template)
 <details>
-  <summary>📌 Meeting Notes of 451</summary>
+  <summary>📌 Meeting Notes of Project</summary>
 
-  - [Meeting #1 of 451 (08.10.2022)](Meeting-1-of-451)
+  - [Meeting 1 -(14.02.2025)](Meeting-1-of-451)
 
 </details>
